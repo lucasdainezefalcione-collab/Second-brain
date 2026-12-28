@@ -46,3 +46,6 @@
 
 ## 15. Cambridge Histories
 **Principal utilidade:** Aprofundar pesquisas sobre história mundial, política, cultura, sociedades, civilizações e diferentes períodos históricos.
+
+video:
+https://notebooklm.link.google/XrDrk9j0z1Q1
